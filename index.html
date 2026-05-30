@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+<body>
+    <script>
+function mostrar(seccion){
+    let contenido = document.getElementById("contenido");
+    if(seccion=="juegos"){
+        contenido.innerHTML = `
+        <h2>🎮 Juegos Educativos</h2>
+        <br>
+        <p>Juego 1: Clasifica los residuos.</p>
+        <p>Juego 2: Encuentra el contenedor correcto.</p>
+        <p>Juego 3: Recicla y gana puntos.</p>
+        `;
+    }
+    if(seccion=="videos"){
+        contenido.innerHTML = `
+        <h2>🎥 Videos Educativos</h2>
+        <br>
+        <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/6jQ7y_qQYUA"
+        frameborder="0" allowfullscreen></iframe>
+        `;
+    }
+}
+</script>
+    <header>
+    <h1>🌳 Parque Limpio y Feliz 🌳</h1>
+    <div class="frases">
+        "Un parque limpio es un regalo para todos."
+        <br><br>
+        "Deposita los residuos en su lugar."
+        <br><br>
+        "Reciclar hoy es cuidar el mañana."
+        <br><br>
+        "La naturaleza no necesita basura."
+    </div>
+</header>
+<nav>
+    <ul>
+        <li><a href="#" onclick="mostrar('juegos')">🎮 Juegos</a></li>
+        <li><a href="#" onclick="mostrar('videos')">🎥 Videos</a></li>
+    </ul>
+</nav>
+<div class="contenido">
+    <div class="tarjeta" id="contenido">
+        <h2>Bienvenido</h2>
+        <br>
+        <p>
+        Aprende a cuidar nuestro parque mediante juegos y videos
+        interactivos sobre el manejo adecuado de residuos sólidos.
+        </p>
+    </div>
+</div>
+
+<footer>
+    Cuidemos juntos nuestros parques y el medio ambiente ♻️
+</footer>
+</body>
+</html>
